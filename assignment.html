@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+//js always in the bottom of body
+//css always above the body
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew & Bean</title>
+    <link href="../bootsrap demo/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-md navbar-light bg-white shadow-sm">
+        <div class="container-fluid">
+            <a class="navbar-brand text-dark d-flex align-items-center" href="#">
+                <img src="../images/logo.jpg" class="me-2 img-fluid" style="width:220px;height:60px;object-fit:contain;"
+                    alt="Faith Infotech Logo">
+                <span class="d-none d-lg-inline">FAITH INFOTECH ACADEMY</span>
+            </a>
+            <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav"
+                aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#cards">Cards</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#form">Forms</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <header class="py-5 bg-light text-center">
+        <div class="container">
+            <h1 class="display-5 fw-bold">Welcome to my site</h1>
+            <p class="lead text-muted">A tiny page showing the grid, cards, a form and a modal.</p>
+            <button class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#demoModal">Open Me!</button>
+        </div>
+    </header>
+    <div class="modal fade" id="demoModal" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true"
+        data-bs-backdrop="static" data-bs-keyboard="false">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white py-2">
+                    <h5 class="modal-title" id="modalTitle">Travel Registration</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+                </div>
+                <div class="modal-body px-4 py-2">
+                    <form>
+                        <div class="text-center mb-2">
+                            <h3 class="fw-bold mb-1">Travel Reservation Form</h3>
+                            <p class="text-muted mb-2">* denotes mandatory fields</p>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="mb-2">
+                                    <label for="name" class="form-label fw-semibold mb-1">Full Name*</label>
+                                    <input type="text" class="form-control" id="name" name="name"
+                                        placeholder="First Name Last Name" required>
+                                </div>
+                                <div class="mb-2">
+                                    <label for="email" class="form-label fw-semibold mb-1">Email Address*</label>
+                                    <input type="email" class="form-control" id="email" name="email"
+                                        placeholder="Enter your email" required>
+                                </div>
+                                <div class="mb-2">
+                                    <label for="package" class="form-label fw-semibold mb-1">Select Tour
+                                        Package*</label>
+                                    <select class="form-select" id="package" name="package" required>
+                                        <option value="">Select a package</option>
+                                        <option value="goa">Goa</option>
+                                        <option value="banglore">Bangalore</option>
+                                    </select>
+                                </div>
+                                <div class="mb-2">
+                                    <label for="date" class="form-label fw-semibold mb-1">Arrival Date*</label>
+                                    <input type="date" class="form-control" id="date" name="date" required>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="mb-2">
+                                    <label for="count" class="form-label fw-semibold mb-1">Number of Persons*</label>
+                                    <input type="number" class="form-control" id="count" name="count" min="1"
+                                        placeholder="Enter number of persons" required>
+                                </div>
+                                <div class="mb-2">
+                                    <label class="form-label fw-semibold mb-1">What would you want to avail?*</label>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="board" name="board">
+                                        <label class="form-check-label" for="board">Boarding</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="food" name="food">
+                                        <label class="form-check-label" for="food">Fooding</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="sight" name="sight">
+                                        <label class="form-check-label" for="sight">Sight Seeing</label>
+                                    </div>
+                                </div>
+                                <div class="mb-2">
+                                    <label for="discount" class="form-label fw-semibold mb-1">Discount Coupon
+                                        Code</label>
+                                    <input type="text" class="form-control" id="discount" name="discount"
+                                        placeholder="Enter coupon code">
+                                </div>
+                                <div class="mb-2">
+                                    <label class="form-label fw-semibold mb-1">Terms and Conditions*</label>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" id="agree" name="terms"
+                                            value="agree" required>
+                                        <label class="form-check-label" for="agree">I agree</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" id="disagree" name="terms"
+                                            value="disagree">
+                                        <label class="form-check-label" for="disagree">I disagree</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="d-grid mt-2">
+                            <button type="submit" class="btn btn-primary">Complete Reservation</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer py-2">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="../bootsrap demo/js/bootstrap.min.js"></script>
+</body>
+
+</html>
