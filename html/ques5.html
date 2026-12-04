@@ -1,0 +1,158 @@
+<!-- Combine semantic structure with HTML5 forms.
+Requirements:
+• Use <header>, <main>, and <footer> for the overall layout.
+• Inside <main>, add a <section> describing the event (date in <time>, location in <address>).
+• Add a second <section> with a <form> that includes:
+o A <fieldset> and <legend> for "Personal Details".
+o Labeled inputs (<label> with for): name (text), email (email), phone (tel), date of birth
+(date).
+o A <select> for ticket type with <option> items.
+o Radio buttons for meal preference.
+o A <textarea> for comments.
+o A required checkbox for accepting terms.
+o A submit <button>.
+• Use HTML5 attributes such as required, placeholder, and min/max. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration</title>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Tech Conference 2026</h1>
+        <p>Welcome to our annual technology event!</p>
+    </header>
+
+    <main>
+
+        <!-- Event Details Section -->
+        <section>
+            <h2>Event Details</h2>
+
+            <p>
+                Join us for an exciting technology conference
+                featuring experts and developers.
+            </p>
+
+            <p>
+                Date:
+                <time datetime="2026-12-15">15 December 2026</time>
+            </p>
+
+            <p>
+                Location:
+                <address>
+                    Technopark, Thiruvananthapuram,
+                    Kerala, India
+                </address>
+            </p>
+        </section>
+
+        <!-- Registration Form Section -->
+        <section>
+            <h2>Event Registration</h2>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>Personal Details</legend>
+
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name"
+                        placeholder="Enter your full name"
+                        required minlength="3">
+                    <br><br>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email"
+                        placeholder="Enter your email"
+                        required>
+                    <br><br>
+
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone"
+                        placeholder="Enter phone number"
+                        pattern="[0-9]{10}"
+                        required>
+                    <br><br>
+
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" id="dob" name="dob"
+                        min="1950-01-01"
+                        max="2010-12-31"
+                        required>
+                    <br><br>
+
+                </fieldset>
+
+                <br>
+
+                <!-- Ticket Selection -->
+                <label for="ticket">Ticket Type:</label>
+                <select id="ticket" name="ticket" required>
+                    <option value="">Select Ticket</option>
+                    <option value="standard">Standard</option>
+                    <option value="premium">Premium</option>
+                    <option value="vip">VIP</option>
+                </select>
+
+                <br><br>
+
+                <!-- Meal Preference -->
+                <fieldset>
+                    <legend>Meal Preference</legend>
+
+                    <input type="radio" id="veg"
+                        name="meal" value="vegetarian" required>
+                    <label for="veg">Vegetarian</label>
+
+                    <input type="radio" id="nonveg"
+                        name="meal" value="non-vegetarian">
+                    <label for="nonveg">Non-Vegetarian</label>
+
+                    <input type="radio" id="vegan"
+                        name="meal" value="vegan">
+                    <label for="vegan">Vegan</label>
+
+                </fieldset>
+
+                <br>
+
+                <!-- Comments -->
+                <label for="comments">Additional Comments:</label>
+                <br>
+                <textarea id="comments" name="comments"
+                    rows="4" cols="40"
+                    placeholder="Enter your comments here"></textarea>
+
+                <br><br>
+
+                <!-- Terms and Conditions -->
+                <input type="checkbox" id="terms"
+                    name="terms" required>
+                <label for="terms">
+                    I accept the terms and conditions.
+                </label>
+
+                <br><br>
+
+                <!-- Submit Button -->
+                <button type="submit">Register Now</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Tech Conference. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

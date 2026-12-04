@@ -1,0 +1,93 @@
+<!-- Goal: Lay out a multi-part page, the way news sites do.
+Requirements:
+• A page <header> with the site name and a <nav> menu (Home, World, Sports, Tech).
+• A <main> with:
+o One featured <article> (headline, image in a <figure>, summary).
+o A <section> titled "Latest News" holding at least three smaller <article> elements.
+• An <aside> with "Trending Topics" and an ordered list.
+• A page <footer> containing an <address> element with contact details.
+Tags practiced: nesting article within section, aside, address, plus multiple headers and footers in one
+page -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Blog Article</title>
+</head>
+<body>
+
+    <article>
+
+        <!-- Article Header -->
+        <header>
+            <h1>The Importance of Learning Programming</h1>
+            <p>Author: Sharika E S</p>
+            <p>
+                Published on:
+                <time datetime="2026-11-25">November 25, 2026</time>
+            </p>
+        </header>
+
+        <!-- First Paragraph -->
+        <section>
+            <h2>Introduction</h2>
+            <p>
+                Programming is one of the most important skills
+                in today's digital world. It helps people create
+                websites, applications and software.
+            </p>
+        </section>
+
+        <!-- Second Paragraph -->
+        <section>
+            <h2>Benefits of Programming</h2>
+            <p>
+                Learning programming improves logical thinking
+                and problem-solving abilities. It also provides
+                many career opportunities in the IT industry.
+            </p>
+        </section>
+
+        <!-- Third Paragraph -->
+        <section>
+            <h2>Future of Programming</h2>
+            <p>
+                Technologies like Artificial Intelligence,
+                Machine Learning and Data Science are growing
+                rapidly. Programming knowledge helps us
+                understand and work with these technologies.
+            </p>
+        </section>
+
+        <!-- Blockquote -->
+        <blockquote>
+            <p>
+                "Everybody in this country should learn how
+                to program a computer because it teaches
+                you how to think."
+            </p>
+            <cite>Steve Jobs</cite>
+        </blockquote>
+
+        <!-- Related Posts -->
+        <aside>
+            <h2>Related Posts</h2>
+            <ul>
+                <li><a href="#python">Introduction to Python</a></li>
+                <li><a href="#html">Learn HTML Basics</a></li>
+                <li><a href="#javascript">JavaScript for Beginners</a></li>
+            </ul>
+        </aside>
+
+        <!-- Article Footer -->
+        <footer>
+            <p>Tags: Programming, Technology, Learning, IT</p>
+            <p>&copy; 2026 Sharika E S. All Rights Reserved.</p>
+        </footer>
+
+    </article>
+
+</body>
+</html>

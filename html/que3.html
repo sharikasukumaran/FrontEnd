@@ -1,0 +1,93 @@
+<!-- Present a recipe using content-focused semantic elements.
+Requirements:
+• Use <main> and <article> for the recipe.
+• Include a <figure> with an <img> and a <figcaption> (use any image URL or local file).
+• Create a "Ingredients" <section> using <ul>.
+• Create a "Steps" <section> using <ol>.
+• Use <mark> to highlight the cooking time and <strong> for important warnings.
+• Add a <details> and <summary> block for "Nutrition Facts".
+Tags practiced: figure, figcaption, ol, ul, mark, strong, details, summary -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Favorite Recipe - Vegetable Fried Rice</title>
+</head>
+<body>
+
+    <article>
+
+        <header>
+            <h1>Vegetable Fried Rice</h1>
+            <p>A simple and delicious homemade recipe!</p>
+        </header>
+
+        <figure>
+            <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=600"
+                 alt="Delicious vegetable fried rice"
+                 width="400">
+            <figcaption>Fresh and tasty homemade vegetable fried rice.</figcaption>
+        </figure>
+
+        <p>
+            <strong>Cooking Time:</strong>
+            <mark>25 minutes</mark>
+        </p>
+
+        <section>
+            <h2>Ingredients</h2>
+
+            <ul>
+                <li>2 cups cooked rice</li>
+                <li>1 carrot (chopped)</li>
+                <li>1/2 cup green peas</li>
+                <li>1 onion (chopped)</li>
+                <li>2 tablespoons oil</li>
+                <li>1 tablespoon soy sauce</li>
+                <li>Salt to taste</li>
+                <li>Pepper powder</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Steps</h2>
+
+            <ol>
+                <li>Heat oil in a pan.</li>
+                <li>Add chopped onions and fry until golden.</li>
+                <li>Add carrots and green peas.</li>
+                <li>Cook the vegetables for 5 minutes.</li>
+                <li>Add cooked rice and mix well.</li>
+                <li>Add soy sauce, salt and pepper.</li>
+                <li>Mix everything and cook for another 2 minutes.</li>
+                <li>Serve hot and enjoy!</li>
+            </ol>
+        </section>
+
+        <p>
+            <strong>Warning:</strong>
+            <strong>Be careful while handling hot oil and the stove.</strong>
+        </p>
+
+        <details>
+            <summary>Nutrition Facts</summary>
+            <ul>
+                <li>Calories: 250 kcal</li>
+                <li>Protein: 6 g</li>
+                <li>Carbohydrates: 40 g</li>
+                <li>Fat: 8 g</li>
+                <li>Fiber: 4 g</li>
+            </ul>
+        </details>
+
+        <footer>
+            <p>Enjoy your homemade vegetable fried rice!</p>
+        </footer>
+
+    </article>
+
+</body>
+</html>
