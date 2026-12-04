@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head><title>Shop Receipt Printer</title></head>
+<body>
+<h2>Shop Receipt Printer</h2>
+<script>
+    // STEP 1: Declare the given data
+    const shop = "my stationery shop";
+    const item1 = "Pen", price1 = "15";
+    const item2 = "Notebook", price2 = "120";
+    const item3 = "Eraser", price3 = "5";
+    const orderNo = "42";
+
+    // STEP 2: Print shop name in uppercase
+    console.log(shop.toUpperCase());
+
+    // STEP 3: Create separator line
+    const separator = "=".repeat(18);
+    console.log(separator);
+
+    // STEP 4: Print header row
+    const header = "Item".padEnd(12) + "Price".padStart(6);
+    console.log(header);
+
+    // STEP 5: Print item rows with aligned names and prices
+    const row1 = item1.padEnd(12) + price1.padStart(6);
+    const row2 = item2.padEnd(12) + price2.padStart(6);
+    const row3 = item3.padEnd(12) + price3.padStart(6);
+    console.log(row1);
+    console.log(row2);
+    console.log(row3);
+
+    // STEP 6: Print separator again
+    console.log(separator);
+
+    // STEP 7: Create order number with five digits
+    const formattedOrder = "ORD-" + orderNo.padStart(5, "0");
+    console.log("Order No: " + formattedOrder);
+
+    // STEP 8: Convert shop name into title case
+    const words = shop.split(" ");
+    const titleCaseShop = words.map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(" ");
+
+    // STEP 9: Print thank-you message using template literal
+    console.log(`Thank you for shopping at ${titleCaseShop}!`);
+
+    // STEP 10: Check the row length
+    console.log("Row length:", row1.length);
+</script>
+</body>
+</html>

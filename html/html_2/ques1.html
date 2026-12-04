@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Travel Reservation Form | Book Your Tour</title>
+
+    <meta name="description"
+          content="Book your travel reservation easily. Select your tour package, arrival date and additional services using our travel reservation form.">
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Travel Reservation Form</h1>
+        <p><strong>* denotes mandatory</strong></p>
+    </header>
+
+    <main>
+
+        <form>
+
+            <label for="name">Full Name*:</label><br>
+            <input type="text" id="name" name="name"
+                   placeholder="FirstName LastName" required>
+            <br><br>
+
+            <label for="email">Email Address*:</label><br>
+            <input type="email" id="email" name="email"
+                   placeholder="EMAIL_ADDRESS" required>
+            <br><br>
+
+            <label for="package">Select Tour Package*:</label><br>
+            <select id="package" name="package" required>
+                <option value="">Select a package</option>
+                <option value="goa">Goa</option>
+                <option value="bangalore">Bangalore</option>
+            </select>
+            <br><br>
+
+            <label for="date">Arrival Date*:</label><br>
+            <input type="date" id="date" name="date" required>
+            <br><br>
+
+            <label for="count">Number of Persons*:</label><br>
+            <input type="number" id="count" name="count"
+                   min="1" placeholder="Number of persons" required>
+            <br><br>
+
+            <p>What would you want to avail?</p>
+
+            <input type="checkbox" id="board" name="services" value="boarding">
+            <label for="board">Boarding</label><br>
+
+            <input type="checkbox" id="food" name="services" value="fooding">
+            <label for="food">Fooding</label><br>
+
+            <input type="checkbox" id="sight" name="services" value="sightseeing">
+            <label for="sight">Sightseeing</label>
+            <br><br>
+
+            <label for="discount">Discount Coupon Code:</label><br>
+            <input type="text" id="discount" name="discount"
+                   placeholder="Enter coupon code">
+            <br><br>
+
+            <p>Terms and Conditions*</p>
+
+            <input type="radio" id="agree" name="terms"
+                   value="agree" required>
+            <label for="agree">I agree</label>
+
+            <input type="radio" id="disagree" name="terms"
+                   value="disagree">
+            <label for="disagree">I disagree</label>
+            <br><br>
+
+            <button type="submit">Complete Reservation</button>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Travel Reservation. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

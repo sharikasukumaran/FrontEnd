@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head><title>ATM Simulator</title></head>
+<body>
+<h2>ATM Simulator</h2>
+<script>
+    // STEP 1: Declare variables
+    let balance = 5000;
+    const correctPin = 1234;
+
+    // STEP 2: Create a function to check PIN
+    function checkPin(pin) {
+        return pin === correctPin;
+    }
+
+    // STEP 3: Ask for PIN using do while loop
+    let attempts = 0;
+    let pin;
+    do {
+        pin = Number(prompt("Enter your PIN:"));
+        attempts++;
+        if (checkPin(pin)) {
+            console.log("Welcome");
+            break;
+        } else {
+            console.log("Wrong PIN");
+        }
+    } while (attempts < 3);
+
+    // STEP 4: Check whether the card should be blocked
+    if (attempts === 3 && !checkPin(pin)) {
+        console.log("Card blocked");
+    } else {
+        // STEP 5: Create withdrawal function
+        function withdraw(amount) {
+            if (amount > balance) {
+                console.log("Insufficient balance");
+            } else if (amount % 100 !== 0) {
+                console.log("Enter amount in multiples of 100");
+            } else {
+                balance -= amount;
+                console.log(`Withdrawn: ${amount}, Balance: ${balance}`);
+            }
+        }
+
+        // STEP 6: Ask for withdrawal amounts using while loop
+        let amount = Number(prompt("Enter withdrawal amount (0 to stop):"));
+        while (amount !== 0) {
+            withdraw(amount);
+            amount = Number(prompt("Enter withdrawal amount (0 to stop):"));
+        }
+
+        // STEP 7: Print final balance
+        console.log(`Thank you. Final balance: ${balance}`);
+    }
+</script>
+</body>
+</html>

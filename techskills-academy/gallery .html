@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gallery - TechSkills Academy</title>
+</head>
+
+<body>
+
+    <h1 align="center">TechSkills Academy</h1>
+    <h2 align="center">Campus Gallery and Media</h2>
+
+    <hr>
+
+    <!-- Campus Images -->
+    <h2>Our Campus</h2>
+
+    <figure>
+        <img src="images/campus1.jpg"
+             alt="Main building of TechSkills Academy"
+             width="400"
+             height="250"
+             loading="lazy"
+             title="Academy Main Building">
+
+        <figcaption>Our Academy Main Building</figcaption>
+    </figure>
+
+    <figure>
+        <img src="images/classroom.jpg"
+             alt="Students attending a classroom session"
+             width="400"
+             height="250"
+             loading="lazy"
+             title="Smart Classroom">
+
+        <figcaption>Our Smart Classroom</figcaption>
+    </figure>
+
+    <figure>
+        <img src="images/computerlab.jpg"
+             alt="Computer laboratory with desktop computers"
+             width="400"
+             height="250"
+             loading="lazy"
+             title="Computer Laboratory">
+
+        <figcaption>Computer Laboratory</figcaption>
+    </figure>
+
+    <hr>
+
+    <!-- Events -->
+    <h2>Academy Events</h2>
+
+    <figure>
+        <img src="images/event1.jpg"
+             alt="Students participating in a technical workshop"
+             width="400"
+             height="250"
+             loading="lazy">
+
+        <figcaption>Technical Workshop</figcaption>
+    </figure>
+
+    <figure>
+        <img src="images/event2.jpg"
+             alt="Students participating in annual day celebrations"
+             width="400"
+             height="250"
+             loading="lazy">
+
+        <figcaption>Annual Day Celebration</figcaption>
+    </figure>
+
+    <figure>
+        <img src="images/event3.jpg"
+             alt="Students receiving certificates"
+             width="400"
+             height="250"
+             loading="lazy">
+
+        <figcaption>Certificate Distribution</figcaption>
+    </figure>
+
+    <hr>
+
+    <!-- Clickable Image Thumbnails -->
+    <h2>View Larger Images</h2>
+
+    <a href="images/campus1.jpg"
+       target="_blank"
+       rel="noopener noreferrer">
+        <img src="images/campus1.jpg"
+             alt="Click to view larger campus image"
+             width="150"
+             height="100"
+             loading="lazy">
+    </a>
+
+    <a href="images/event1.jpg"
+       target="_blank"
+       rel="noopener noreferrer">
+        <img src="images/event1.jpg"
+             alt="Click to view larger event image"
+             width="150"
+             height="100"
+             loading="lazy">
+    </a>
+
+    <hr>
+
+    <!-- WebP Picture with Fallback -->
+    <h2>Campus Building</h2>
+
+    <picture>
+        <source srcset="images/campus.webp" type="image/webp">
+
+        <img src="images/campus.jpg"
+             alt="Front view of the academy campus"
+             width="500"
+             height="300"
+             loading="lazy">
+    </picture>
+
+    <hr>
+
+    <!-- Responsive Image using srcset and sizes -->
+    <h2>Responsive Campus Image</h2>
+
+    <img
+        src="images/campus-medium.jpg"
+        srcset="images/campus-small.jpg 480w,
+                images/campus-medium.jpg 800w,
+                images/campus-large.jpg 1200w"
+        sizes="(max-width: 600px) 100vw,
+               (max-width: 1000px) 80vw,
+               600px"
+        alt="Panoramic view of TechSkills Academy campus"
+        width="600"
+        height="350"
+        loading="lazy">
+
+    <hr>
+
+    <!-- Welcome Audio -->
+    <h2>Welcome Message</h2>
+
+    <p>Listen to our welcome message.</p>
+
+    <audio controls>
+        <source src="audio/welcome.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <hr>
+
+    <!-- Campus Tour Video -->
+    <h2>Campus Tour</h2>
+
+    <video width="600"
+           height="350"
+           controls
+           poster="images/campus1.jpg">
+
+        <source src="videos/campus-tour.mp4" type="video/mp4">
+
+        Your browser does not support the video element.
+    </video>
+
+    <hr>
+
+    <!-- External Video (Optional) -->
+    <h2>Watch Our Introduction</h2>
+
+    <iframe
+        width="560"
+        height="315"
+        src="https://www.youtube.com/embed/VIDEO_ID"
+        title="TechSkills Academy Introduction Video">
+    </iframe>
+
+    <hr>
+
+    <a href="index.html">Back to Home</a> |
+    <a href="courses.html">View Courses</a> |
+    <a href="contact.html">Contact Us</a>
+
+</body>
+</html>

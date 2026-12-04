@@ -1,0 +1,374 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration - TechSkills Academy></title>
+</head>
+
+<body>
+
+    <h1 align="center">TechSkills Academy</h1>
+    <h2 align="center">Student Registration Form</h2>
+
+    <p align="center">
+        Fill in the details below to register for your preferred course.
+    </p>
+
+    <hr>
+
+    <form action="https://httpbin.org/post"
+          method="post"
+          enctype="multipart/form-data"
+          autocomplete="on">
+          
+
+        <!-- 1. PERSONAL DETAILS -->
+        <fieldset>
+            <legend><strong>1. Personal Details</strong></legend>
+
+            <label for="fullname">Full Name:</label><br>
+            <input type="text"
+                   id="fullname"
+                   name="fullname"
+                   placeholder="Enter your full name"
+                   minlength="3"
+                   maxlength="50"
+                   required
+                   autofocus>
+            <br><br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email"
+                   id="email"
+                   name="email"
+                   placeholder="example@gmail.com"
+                   required>
+            <br><br>
+
+            <label for="password">Password:</label><br>
+            <input type="password"
+                   id="password"
+                   name="password"
+                   placeholder="Enter a test password"
+                   minlength="6"
+                   required>
+            <br><br>
+
+            <label for="phone">Phone Number:</label><br>
+            <input type="tel"
+                   id="phone"
+                   name="phone"
+                   placeholder="Enter 10 digit mobile number"
+                   pattern="[0-9]{10}"
+                   title="Enter exactly 10 digits"
+                   required>
+            <br><br>
+
+            <label for="website">LinkedIn / Website:</label><br>
+            <input type="url"
+                   id="website"
+                   name="website"
+                   placeholder="https://www.linkedin.com/in/username">
+            <br><br>
+
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date"
+                   id="dob"
+                   name="dob"
+                   required>
+            <br><br>
+
+            <strong>Gender:</strong><br>
+
+            <input type="radio"
+                   id="male"
+                   name="gender"
+                   value="Male">
+            <label for="male">Male</label>
+
+            <input type="radio"
+                   id="female"
+                   name="gender"
+                   value="Female">
+            <label for="female">Female</label>
+
+            <input type="radio"
+                   id="other"
+                   name="gender"
+                   value="Other">
+            <label for="other">Other</label>
+
+        </fieldset>
+
+        <br>
+
+        <!-- 2. COURSE SELECTION -->
+        <fieldset>
+            <legend><strong>2. Course Selection</strong></legend>
+
+            <label for="course">Select Your Course:</label><br>
+
+            <select id="course" name="course" required>
+
+                <option value="">-- Select a Course --</option>
+
+                <optgroup label="Programming Courses">
+                    <option value="Python">Python Programming</option>
+                    <option value="Java">Java Programming</option>
+                    <option value="Full Stack" selected>Full Stack Development</option>
+                </optgroup>
+
+                <optgroup label="Data Courses">
+                    <option value="Data Analytics">Data Analytics</option>
+                    <option value="Data Science">Data Science</option>
+                </optgroup>
+
+                <optgroup label="Cloud Courses">
+                    <option value="Azure">Microsoft Azure</option>
+                    <option value="AWS">Amazon AWS</option>
+                </optgroup>
+
+            </select>
+
+            <br><br>
+
+            <label for="othercourses">Additional Courses (Select multiple):</label><br>
+
+            <select id="othercourses"
+                    name="othercourses"
+                    multiple
+                    size="4">
+
+                <option value="SQL">SQL</option>
+                <option value="HTML">HTML</option>
+                <option value="CSS">CSS</option>
+                <option value="JavaScript">JavaScript</option>
+
+            </select>
+
+            <br><br>
+
+            <strong>Your Skills:</strong><br>
+
+            <input type="checkbox"
+                   id="python"
+                   name="skills"
+                   value="Python"
+                   checked>
+            <label for="python">Python</label>
+
+            <input type="checkbox"
+                   id="sql"
+                   name="skills"
+                   value="SQL">
+            <label for="sql">SQL</label>
+
+            <input type="checkbox"
+                   id="html"
+                   name="skills"
+                   value="HTML">
+            <label for="html">HTML</label>
+
+            <input type="checkbox"
+                   id="excel"
+                   name="skills"
+                   value="Excel">
+            <label for="excel">Excel</label>
+
+            <br><br>
+
+            <label for="city">Preferred City:</label><br>
+
+            <input type="text"
+                   id="city"
+                   name="city"
+                   list="cities"
+                   placeholder="Choose or enter a city">
+
+            <datalist id="cities">
+                <option value="Trivandrum">
+                <option value="Kochi">
+                <option value="Chennai">
+                <option value="Bangalore">
+                <option value="Noida">
+            </datalist>
+
+        </fieldset>
+
+        <br>
+
+        <!-- 3. PREFERENCES -->
+        <fieldset>
+            <legend><strong>3. Preferences</strong></legend>
+
+            <label for="age">Age:</label><br>
+            <input type="number"
+                   id="age"
+                   name="age"
+                   min="16"
+                   max="60"
+                   step="1"
+                   placeholder="Enter your age">
+            <br><br>
+
+            <label for="rating">Rate Your Current Skill Level (1-10):</label><br>
+            <input type="range"
+                   id="rating"
+                   name="rating"
+                   min="1"
+                   max="10"
+                   value="5"
+                   step="1">
+            <br><br>
+
+            <label for="color">Choose Your Favourite Color:</label><br>
+            <input type="color"
+                   id="color"
+                   name="color"
+                   value="#0000ff">
+            <br><br>
+
+            <label for="classtime">Preferred Class Time:</label><br>
+            <input type="time"
+                   id="classtime"
+                   name="classtime">
+            <br><br>
+
+            <label for="interview">Preferred Interview Date and Time:</label><br>
+            <input type="datetime-local"
+                   id="interview"
+                   name="interview">
+            <br><br>
+
+            <label for="startmonth">Preferred Course Start Month:</label><br>
+            <input type="month"
+                   id="startmonth"
+                   name="startmonth">
+            <br><br>
+
+            <label for="startweek">Preferred Starting Week:</label><br>
+            <input type="week"
+                   id="startweek"
+                   name="startweek">
+            <br><br>
+
+            <label for="batch">Selected Batch Number (Read Only):</label><br>
+            <input type="text"
+                   id="batch"
+                   name="batch"
+                   value="Batch 2027"
+                   readonly>
+            <br><br>
+
+            <label for="campus">Campus:</label><br>
+            <input type="text"
+                   id="campus"
+                   name="campus"
+                   value="Trivandrum"
+                   disabled>
+
+        </fieldset>
+
+        <br>
+
+        <!-- 4. UPLOADS AND MESSAGE -->
+        <fieldset>
+            <legend><strong>4. Uploads and Message</strong></legend>
+
+            <label for="resume">Upload Resume:</label><br>
+
+            <input type="file"
+                   id="resume"
+                   name="resume"
+                   accept=".pdf,.doc,.docx"
+                   multiple>
+            <br><br>
+
+            <label for="message">Tell Us About Yourself:</label><br>
+
+            <textarea id="message"
+                      name="message"
+                      rows="6"
+                      cols="50"
+                      maxlength="300"
+                      placeholder="Write something about yourself..."></textarea>
+
+            <br><br>
+
+            <input type="hidden"
+                   name="form_source"
+                   value="TechSkills Academy Registration">
+
+        </fieldset>
+
+        <br>
+
+        <!-- 5. INDICATORS -->
+        <fieldset>
+            <legend><strong>5. Registration Indicators</strong></legend>
+
+            <label>Form Completion:</label><br>
+
+            <progress id="completion"
+                      value="75"
+                      max="100">
+                75%
+            </progress>
+
+            <br><br>
+
+            <label>Course Fee Paid:</label><br>
+
+            <meter id="fee"
+                   value="5000"
+                   min="0"
+                   max="20000"
+                   low="5000"
+                   high="15000"
+                   optimum="20000">
+                ₹5,000
+            </meter>
+
+            <p>Example: ₹5,000 paid out of ₹20,000.</p>
+
+        </fieldset>
+
+        <br>
+
+        <!-- 6. BUTTONS -->
+        <fieldset>
+            <legend><strong>6. Form Actions</strong></legend>
+
+            <input type="submit"
+                   value="Submit Registration">
+
+            <input type="reset"
+                   value="Reset Form">
+
+            <input type="button"
+                   value="Click Me"
+                   onclick="alert('Welcome to TechSkills Academy!')">
+
+            <br><br>
+
+            <button type="submit">Register Now</button>
+
+            <button type="button"
+                    onclick="alert('Thank you for visiting!')">
+                Show Message
+            </button>
+
+            <button type="button" disabled>
+                Currently Unavailable
+            </button>
+
+        </fieldset>
+
+    </form>
+
+    <br>
+
+    <a href="index.html">Back to Home</a>
+
+</body>
+</html>

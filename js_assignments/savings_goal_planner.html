@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head><title>Savings Goal Planner</title></head>
+<body>
+<h2>Savings Goal Planner</h2>
+<script>
+    // STEP 1: Declare the given values
+    const goal = 15000;
+    const startBalance = 1000;
+
+    // STEP 2: Ask for monthly savings using do while loop
+    let monthlySaving;
+    do {
+        monthlySaving = Number(prompt("Enter monthly saving amount:"));
+    } while (Number.isNaN(monthlySaving) || monthlySaving <= 0);
+
+    // STEP 3: Calculate balance month by month using while loop
+    let balance = startBalance;
+    let months = 0;
+
+    while (balance < goal) {
+        balance += monthlySaving;
+        months++;
+        console.log(`Month ${months}: ${balance}`);
+    }
+    console.log(`Goal reached in ${months} months`);
+
+    // STEP 4: Create a function to calculate months needed
+    function monthsToReach(goal, monthly, start) {
+        let currentBalance = start;
+        let totalMonths = 0;
+        while (currentBalance < goal) {
+            currentBalance += monthly;
+            totalMonths++;
+        }
+        return totalMonths;
+    }
+
+    // STEP 5: Create a function to identify the plan type
+    function planType(months) {
+        if (months <= 4) {
+            return "Fast plan";
+        } else if (months <= 8) {
+            return "Balanced plan";
+        } else {
+            return "Slow plan";
+        }
+    }
+
+    // STEP 6: Compare different monthly saving plans using for loop
+    const savingPlans = [1000, 2000, 3000, 4000, 5000];
+
+    for (let i = 0; i < savingPlans.length; i++) {
+        const amount = savingPlans[i];
+        const requiredMonths = monthsToReach(goal, amount, startBalance);
+        const plan = planType(requiredMonths);
+        console.log(`Monthly ${amount} -> ${requiredMonths} months -> ${plan}`);
+    }
+</script>
+</body>
+</html>

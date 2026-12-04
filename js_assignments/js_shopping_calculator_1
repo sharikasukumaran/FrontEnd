@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shopping Bill Calculator</title>
+</head>
+<body>
+    <h2>Shopping Bill Calculator</h2>
+    <script>
+        // STEP 1: Declare variables
+        const itemName = "Notebook";
+        const price = 250;
+        const quantity = 4;
+        const discountPercent = 10;
+        const gstPercent = 18;
+        const deliveryCharge = 50;
+        const coupon = 20;
+
+        // STEP 2: Calculate subtotal
+        const subtotal = price * quantity;
+
+        // STEP 3: Calculate discount
+        const discountAmount = subtotal * discountPercent / 100;
+
+        // STEP 4: Calculate amount after discount
+        const discountedAmount = subtotal - discountAmount;
+
+        // STEP 5: Calculate GST
+        const gstAmount = discountedAmount * gstPercent / 100;
+
+        // STEP 6: Calculate total with GST
+        const totalWithGST = discountedAmount + gstAmount;
+
+        // STEP 7: Add delivery charge using +=
+        let total = totalWithGST;
+        total += deliveryCharge;
+
+        // STEP 8: Subtract coupon using -=
+        total -= coupon;
+
+        // STEP 9: Check free delivery eligibility
+        const freeDelivery = subtotal >= 1000;
+
+        // STEP 10: Check whether quantity is even
+        const isEven = quantity % 2 === 0;
+
+        // STEP 11: Display all values
+        console.log("----- SHOPPING BILL -----");
+        console.log("Item Name:", itemName);
+        console.log("Price:", price);
+        console.log("Quantity:", quantity);
+        console.log("Discount Percentage:", discountPercent + "%");
+        console.log("GST Percentage:", gstPercent + "%");
+        console.log("Delivery Charge:", deliveryCharge);
+        console.log("Coupon:", coupon);
+        console.log("Subtotal:", subtotal);
+        console.log("Discount Amount:", discountAmount);
+        console.log("Amount After Discount:", discountedAmount);
+        console.log("GST Amount:", gstAmount);
+        console.log("Total With GST:", totalWithGST);
+        console.log("Total After Delivery Charge:", totalWithGST + deliveryCharge);
+        console.log("Final Total After Coupon:", total);
+        console.log("Free Delivery Eligible:", freeDelivery);
+        console.log("Quantity Is Even:", isEven);
+
+        // STEP 12: Display data types
+        console.log("Data Type of itemName:", typeof itemName);
+        console.log("Data Type of subtotal:", typeof subtotal);
+        console.log("Data Type of freeDelivery:", typeof freeDelivery);
+    </script>
+</body>
+</html>

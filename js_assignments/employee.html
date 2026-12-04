@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee ID Card Formatter</title>
+</head>
+<body>
+    <h2>Employee ID Card Formatter</h2>
+    <script>
+        // STEP 1: Declare given variables
+        const rawName = " rAVi kuMAR nAIr ";
+        const rawEmail = " Ravi.Nair@Company.COM ";
+        const phone = "9876543210";
+        const empNo = "7";
+
+        // STEP 2: Print name length before and after trimming
+        console.log("Length before trim:", rawName.length);
+        const cleanName = rawName.trim().replace(/\s+/g, " ").toLowerCase();
+        console.log("Length after trim:", cleanName.length);
+
+        // STEP 3: Print clean name in lowercase
+        console.log("Clean name:", cleanName);
+
+        // STEP 4: Extract first name using slice() and indexOf()
+        const firstName = cleanName.slice(0, cleanName.indexOf(" "));
+        console.log("First name:", firstName);
+
+        // STEP 5: Extract last name using slice() and lastIndexOf()
+        const lastName = cleanName.slice(cleanName.lastIndexOf(" ") + 1);
+        console.log("Last name:", lastName);
+
+        // STEP 6: Extract initials using split(), charAt() and toUpperCase()
+        const nameParts = cleanName.split(" ");
+        const initials = nameParts[0].charAt(0).toUpperCase() + nameParts[1].charAt(0).toUpperCase() + nameParts[2].charAt(0).toUpperCase();
+        console.log("Initials:", initials);
+
+        // STEP 7: Clean email using trim() and toLowerCase()
+        const cleanEmail = rawEmail.trim().toLowerCase();
+        console.log("Email:", cleanEmail);
+
+        // STEP 8: Extract username and domain
+        const username = cleanEmail.slice(0, cleanEmail.indexOf("@"));
+        const domain = cleanEmail.slice(cleanEmail.indexOf("@") + 1);
+        console.log("Username:", username);
+        console.log("Domain:", domain);
+
+        // STEP 9: Mask phone number using slice() and padStart()
+        const maskedPhone = phone.slice(-4).padStart(phone.length, "*");
+        console.log("Masked phone:", maskedPhone);
+
+        // STEP 10: Create employee ID using padStart()
+        const employeeID = "EMP" + empNo.padStart(3, "0");
+        console.log("Employee ID:", employeeID);
+
+        // STEP 11: Check email conditions
+        console.log("Email includes company:", cleanEmail.includes("company"));
+        console.log("Email starts with ravi:", cleanEmail.startsWith("ravi"));
+        console.log("Email ends with .com:", cleanEmail.endsWith(".com"));
+    </script>
+</body>
+</html>

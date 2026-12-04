@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Game Score Tracker</title>
+</head>
+<body>
+    <h2>Game Score Tracker</h2>
+    <script>
+        // STEP 1: Declare starting values
+        let score = 0;
+        let lives = 3;
+        let level = 1;
+        console.log("Starting Score:", score);
+
+        // STEP 2: Collect coins - add 100 points
+        score += 100;
+        console.log("After Collecting Coins:", score);
+
+        // STEP 3: Hit obstacle - subtract 30 points
+        score -= 30;
+        console.log("After Obstacle:", score);
+
+        // STEP 4: Triple bonus - multiply score by 3
+        score *= 3;
+        console.log("After Triple Bonus:", score);
+
+        // STEP 5: Half penalty - divide score by 2
+        score /= 2;
+        console.log("After Half Penalty:", score);
+
+        // STEP 6: Lose one life using decrement
+        lives--;
+        console.log("After Losing One Life:", lives);
+
+        // STEP 7: Reach next level using increment
+        level++;
+        console.log("After Reaching Next Level:", level);
+
+        // STEP 8: Check score and level using &&
+        const bonusEligible = score > 100 && level >= 2;
+        console.log("Bonus Eligible:", bonusEligible);
+
+        // STEP 9: Keep leftover points after dividing by 50
+        score %= 50;
+        console.log("After Converting Points into Badges:", score);
+
+        // STEP 10: Check game status
+        const isGameOver = lives === 0;
+        const canContinue = !isGameOver;
+
+        // STEP 11: Print final values
+        console.log("----- FINAL GAME STATUS -----");
+        console.log("Final Score:", score);
+        console.log("Final Lives:", lives);
+        console.log("Final Level:", level);
+        console.log("Is Game Over:", isGameOver);
+        console.log("Can Continue:", canContinue);
+
+        // BONUS: Square the score using **=
+        score **= 2;
+        console.log("Score After Squaring:", score);
+    </script>
+</body>
+</html>

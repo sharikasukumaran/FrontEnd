@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Social Media Post Cleaner</title>
+</head>
+<body>
+    <h2>Social Media Post Cleaner</h2>
+    <script>
+        // STEP 1: Declare the original post
+        const post = " Learning JavaScript is FUN!!! Loving the #WebDev journey #JavaScript #Coding ";
+
+        // STEP 2: Remove extra spaces and convert to lowercase
+        let clean = post.trim().replace(/\s+/g, " ").toLowerCase();
+
+        // STEP 3: Replace !!! with ! using replaceAll()
+        clean = clean.replaceAll("!!!", "!");
+
+        // STEP 4: Replace fun with awesome using replace()
+        clean = clean.replace("fun", "awesome");
+
+        // STEP 5: Print preview of first 19 characters
+        const preview = clean.slice(0, 19) + "...";
+        console.log("Preview:", preview);
+
+        // STEP 6: Find first and last hashtag positions
+        console.log("First # at:", clean.indexOf("#"));
+        console.log("Last # at:", clean.lastIndexOf("#"));
+
+        // STEP 7: Extract last hashtag
+        const lastHashtag = clean.slice(clean.lastIndexOf("#"));
+        console.log("Last hashtag:", lastHashtag);
+
+        // STEP 8: Count words
+        const words = clean.split(" ");
+        console.log("Word count:", words.length);
+
+        // STEP 9: Count hashtags
+        const hashtagCount = clean.split("#").length - 1;
+        console.log("Hashtag count:", hashtagCount);
+
+        // STEP 10: Check string conditions
+        console.log("Starts with learning:", clean.startsWith("learning"));
+        console.log("Ends with #coding:", clean.endsWith("#coding"));
+        console.log("Includes #javascript:", clean.includes("#javascript"));
+
+        // STEP 11: Print separator and cleaned post
+        const separator = "=".repeat(30);
+        console.log(separator);
+        console.log(clean);
+        console.log(separator);
+    </script>
+</body>
+</html>

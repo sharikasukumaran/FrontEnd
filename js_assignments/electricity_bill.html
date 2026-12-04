@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head><title>Electricity Bill Calculator</title></head>
+<body>
+<h2>Electricity Bill Calculator</h2>
+<script>
+    // STEP 1: Declare units used by 5 customers
+    const unitsList = [80, 150, 260, 100, 200];
+
+    // STEP 2: Create a function to calculate the bill
+    function calculateBill(units) {
+        let bill;
+        if (units <= 100) {
+            bill = 0;
+        } else if (units <= 200) {
+            bill = (units - 100) * 3;
+        } else {
+            bill = 300 + (units - 200) * 5;
+        }
+        return bill + 50;
+    }
+
+    // STEP 3: Use for loop to calculate each customer's bill
+    let totalCollection = 0;
+    const bills = [];
+
+    for (let i = 0; i < unitsList.length; i++) {
+        const bill = calculateBill(unitsList[i]);
+        bills.push(bill);
+        console.log(`Customer ${i + 1}: ${unitsList[i]} units, Bill = ${bill}`);
+        totalCollection += bill;
+    }
+
+    // STEP 4: Print total collection
+    console.log("Total collection:", totalCollection);
+
+    // STEP 5: Use while loop to count bills above Rs. 300
+    let i = 0;
+    let count = 0;
+    while (i < bills.length) {
+        if (bills[i] > 300) {
+            count++;
+        }
+        i++;
+    }
+    console.log("Customers with bill above 300:", count);
+
+    // STEP 6: Use do while loop to validate new customer's units
+    let newUnits;
+    do {
+        newUnits = Number(prompt("Enter new customer's electricity units:"));
+    } while (Number.isNaN(newUnits) || newUnits < 0);
+
+    // STEP 7: Print new customer's bill
+    console.log("New customer bill:", calculateBill(newUnits));
+</script>
+</body>
+</html>

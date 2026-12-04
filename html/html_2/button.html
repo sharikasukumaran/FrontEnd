@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Button</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        .search-container {
+            display: flex;
+            width: 90%;
+            margin: 30px auto;
+        }
+
+        input[type="text"] {
+            width: 80%;
+            padding: 12px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            width: 20%;
+            padding: 12px;
+            background-color: #2196F3;
+            color: white;
+            font-size: 16px;
+            border: 1px solid #2196F3;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0b7dda;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>5. Create a Search Button</h2>
+
+    <div class="search-container">
+
+        <input type="text" placeholder="Search.." id="search">
+
+        <button type="button" onclick="searchItem()">
+            🔍
+        </button>
+
+    </div>
+
+    <script>
+        function searchItem() {
+            var value = document.getElementById("search").value;
+
+            if (value.trim() === "") {
+                alert("Please enter something to search!");
+            } else {
+                alert("You searched for: " + value);
+            }
+        }
+    </script>
+
+</body>
+</html>
