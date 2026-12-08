@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pharmacist Dashboard | CME Clinical Care</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/common.js" defer></script>
+  <script src="js/pharmacy.js" defer></script>
+</head>
+<body class="dashboard-page" data-role="PHARMACIST">
+  <aside class="sidebar">
+    <a class="brand" href="index.html"><span class="brand-mark">+</span><span>CME <small>CLINICAL CARE</small></span></a>
+    <div class="sidebar-label">WORKSPACE</div>
+    <nav class="side-nav"><a class="active" href="#" aria-current="page">▦ <span>Dashboard</span></a><a href="index.html">⌂ <span>Home page</span></a></nav>
+    <div class="sidebar-bottom"><div class="user-avatar" id="userAvatar">U</div><div class="user-meta"><b id="sidebarName">Staff User</b><small id="sidebarRole">Pharmacist Dashboard</small></div><button class="logout-link" id="logoutBtn">↪</button></div>
+  </aside>
+  <main class="dashboard-main">
+    <header class="topbar"><div><span class="eyebrow">CME CLINICAL CARE / WORKSPACE</span><h1>Pharmacist Dashboard</h1></div><div class="topbar-right"><span class="date-label" id="todayLabel"></span><span class="status-dot">● Online</span></div></header>
+    
+    <section class="welcome-row"><div><h2>Pharmacy workspace</h2><p class="muted">Check medicine availability, manage batches and record dispensing.</p></div><span class="role-chip">PHARMACY</span></section>
+    <section class="stats-grid"><article class="stat-card"><span>Medicine types</span><b id="medicineCount">0</b><small>Unique medicines</small></article><article class="stat-card"><span>Total units</span><b id="stockCount">0</b><small>Across all batches</small></article><article class="stat-card"><span>Low stock</span><b id="lowStockCount">0</b><small>10 units or fewer</small></article></section>
+    <section class="content-grid">
+      <article class="card"><div class="card-heading"><div><span class="eyebrow">INVENTORY</span><h2>Add medicine batch</h2></div></div>
+        <form id="medicineForm" novalidate class="form-grid"><div class="field full"><label for="medicineName">Medicine name *</label><input id="medicineName" required maxlength="100" placeholder="Medicine name"><small class="field-error" data-error="medicineName"></small></div>
+        <div class="field"><label for="batchNumber">Batch number *</label><input id="batchNumber" required maxlength="40" placeholder="Batch ID"><small class="field-error" data-error="batchNumber"></small></div>
+        <div class="field"><label for="medicineQuantity">Quantity *</label><input id="medicineQuantity" type="number" min="1" max="100000" required placeholder="Units"><small class="field-error" data-error="medicineQuantity"></small></div>
+        <div class="field"><label for="manufactureDate">Manufacturing date *</label><input id="manufactureDate" type="date" required><small class="field-error" data-error="manufactureDate"></small></div>
+        <div class="field"><label for="expiryDate">Expiry date *</label><input id="expiryDate" type="date" required><small class="field-error" data-error="expiryDate"></small></div>
+        <div class="field full"><button class="btn btn-primary" type="submit">Add batch</button></div></form>
+      </article>
+      <article class="card"><div class="card-heading"><div><span class="eyebrow">MEDICINE LOOKUP</span><h2>Check availability</h2></div></div>
+        <label for="medicineSearch">Search medicine</label><input id="medicineSearch" placeholder="Type a medicine name"><div id="medicineSearchResult" class="search-result">Search to check available stock.</div>
+        <p class="hint">Expired batches are excluded from available stock.</p>
+      </article>
+    </section>
+    <section class="card table-card"><div class="card-heading"><div><span class="eyebrow">STOCK REGISTER</span><h2>Medicine batches</h2></div><button class="btn btn-outline btn-small" id="refreshPharmacy">Refresh</button></div>
+      <div class="table-wrap"><table><thead><tr><th>Medicine</th><th>Batch</th><th>Manufactured</th><th>Expires</th><th>Available</th><th>Dispense</th></tr></thead><tbody id="medicineRows"><tr><td colspan="6" class="empty">No medicine batches added.</td></tr></tbody></table></div>
+    </section>
+    <div class="toast" id="toast" role="status"></div>
+
+  </main>
+</body>
+</html>

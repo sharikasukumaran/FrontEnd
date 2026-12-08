@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab Technician Dashboard | CME Clinical Care</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/common.js" defer></script>
+  <script src="js/lab.js" defer></script>
+</head>
+<body class="dashboard-page" data-role="LAB_TECHNICIAN">
+  <aside class="sidebar">
+    <a class="brand" href="index.html"><span class="brand-mark">+</span><span>CME <small>CLINICAL CARE</small></span></a>
+    <div class="sidebar-label">WORKSPACE</div>
+    <nav class="side-nav"><a class="active" href="#" aria-current="page">▦ <span>Dashboard</span></a><a href="index.html">⌂ <span>Home page</span></a></nav>
+    <div class="sidebar-bottom"><div class="user-avatar" id="userAvatar">U</div><div class="user-meta"><b id="sidebarName">Staff User</b><small id="sidebarRole">Lab Technician Dashboard</small></div><button class="logout-link" id="logoutBtn">↪</button></div>
+  </aside>
+  <main class="dashboard-main">
+    <header class="topbar"><div><span class="eyebrow">CME CLINICAL CARE / WORKSPACE</span><h1>Lab Technician Dashboard</h1></div><div class="topbar-right"><span class="date-label" id="todayLabel"></span><span class="status-dot">● Online</span></div></header>
+    
+    <section class="welcome-row"><div><h2>Laboratory workspace</h2><p class="muted">Record test requests and update laboratory results.</p></div><span class="role-chip">LABORATORY</span></section>
+    <section class="stats-grid"><article class="stat-card"><span>Total requests</span><b id="labTotal">0</b><small>Requests in this demo</small></article><article class="stat-card"><span>Pending</span><b id="labPending">0</b><small>Awaiting processing</small></article><article class="stat-card"><span>Completed</span><b id="labCompleted">0</b><small>Results recorded</small></article></section>
+    <section class="content-grid">
+      <article class="card"><div class="card-heading"><div><span class="eyebrow">LAB REQUEST</span><h2>Add test request</h2></div></div>
+        <form id="labForm" novalidate class="form-grid"><div class="field full"><label for="labPatient">Patient *</label><select id="labPatient" required><option value="">Select patient</option></select><small class="field-error" data-error="labPatient"></small></div>
+        <div class="field full"><label for="testName">Test name *</label><input id="testName" required maxlength="100" placeholder="e.g. Complete blood count"><small class="field-error" data-error="testName"></small></div>
+        <div class="field full"><button class="btn btn-primary" type="submit">Add request</button></div></form>
+      </article>
+      <article class="card"><span class="eyebrow">LAB WORKFLOW</span><h2>Processing steps</h2><div class="step-list"><p><b>01</b> Review the patient and requested test.</p><p><b>02</b> Update the request status to In progress.</p><p><b>03</b> Enter the result and mark it Completed.</p></div><p class="hint">This demo stores results in the browser. It does not send reports to a real medical record.</p></article>
+    </section>
+    <section class="card table-card"><div class="card-heading"><div><span class="eyebrow">TEST REGISTER</span><h2>Laboratory requests</h2></div><button class="btn btn-outline btn-small" id="refreshLab">Refresh</button></div>
+      <div class="table-wrap"><table><thead><tr><th>Patient</th><th>MMR ID</th><th>Test</th><th>Status</th><th>Result / Action</th></tr></thead><tbody id="labRows"><tr><td colspan="5" class="empty">No test requests.</td></tr></tbody></table></div>
+    </section>
+    <div class="toast" id="toast" role="status"></div>
+
+  </main>
+</body>
+</html>

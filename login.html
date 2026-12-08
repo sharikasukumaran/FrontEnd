@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">#universal transformation format
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Staff Login | CME Clinical Care</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/common.js" defer></script>
+  <script src="js/login.js" defer></script>
+</head>
+<body class="auth-page">
+  <a class="back-link" href="index.html">← Back to home</a>
+  <main class="auth-layout">
+    <section class="auth-intro"><div class="brand brand-light"><span class="brand-mark">+</span><span>CME <small>CLINICAL CARE</small></span></div><span class="eyebrow">STAFF PORTAL</span><h1>Welcome back.</h1><p>Sign in to access your role-specific clinical workspace.</p><div class="auth-note">Your dashboard is selected automatically according to your assigned role.</div></section>
+    <section class="auth-card">
+      <!-- <span class="eyebrow">SECURE WORKSPACE</span><h2>Staff login</h2><p class="muted">Enter your staff credentials to continue.</p> -->
+      <form id="loginForm" novalidate>
+        <label for="username">Username</label>
+        <input id="username" name="username" autocomplete="username" placeholder="Enter username" required>
+        <small class="field-error" id="usernameError"></small>
+        <label for="password">Password</label><div class="password-wrap">
+        <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter password" required><button class="password-toggle" type="button" id="togglePassword">Show</button></div>
+        <small class="field-error" id="passwordError"></small>
+        <p class="form-error" id="loginError" role="alert"></p>
+        <button class="btn btn-primary btn-full" type="submit">Sign in <span>→</span></button>
+      </form>
+      <div class="demo-box"><b>Demo accounts</b><small>Receptionist: receptionist / demo123</small><small>Doctor: doctor / demo123</small><small>Pharmacist: pharmacist / demo123</small><small>Lab Technician:  / demo123</small></div>
+    </section>
+  </main>
+</body>
+</html>
